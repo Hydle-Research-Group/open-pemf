@@ -47,7 +47,13 @@ The OpenPEMF firmware is designed to have 3 levels a user can "session" with. Al
 
 The firmware also allows the session frequency to be changed. Users can pick between 1 up to 1000Hz (1kHz). By default, the frequency of a session is set to 60Hz.
 
-With all of this in mind, it should be known that the OpenPEMF unit and other PEMF devices do **NOT** generate ionizing radiation. The device frequency is well below that of radio waves, and is technically considered low-frequency.  
+## Safety First
+
+As a first statement: The OpenPEMF unit and other PEMF devices do **NOT** generate ionizing radiation. OpenPEMF operates at a frequency well below that of radio waves, and is technically considered low to ultra-low frequency.
+
+As a second statement: The OpenPEMF firmware is written with many important design choices. You can read [our official guide](https://github.com/Hydle-Research-Group/media/blob/main/standards/medical.md) for writing medical-grade software, or look at the architecture below: 
+
+![OpenPEMF Firmware Architecture](assets/schematics/firmware.png)
 
 ## Usage
 
