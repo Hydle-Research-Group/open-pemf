@@ -55,22 +55,6 @@ As a second statement: The OpenPEMF firmware is written with many important desi
 
 ![OpenPEMF Firmware Architecture](assets/schematics/firmware.png)
 
-## Usage
-
-Power on the device by plugging the 12V DC (2A) power supply into the jack near the back of the device.
-
-Once the device is on, you will likely need to configure the level. Pick a level depending on the pain you are feeling:
-
-- Level 1 lasts 5 minutes and is low intensity. *For little to no pain*
-- Level 2 lasts 15 minutes and reaches medium intensity. *For medium pain, i.e. a bruise*
-- Level 3 lasts 20 minutes and reaches the highest intensity. *For hard pain, such as aches, soreness, or torn muscles.*
-
-Once you are ready, hold the applicator on a targeted area (preferably where pain is occurring) and click "Start Session" to start the device. 
-
-## Building Your Own
-
-*[See the instructions](INSTRUCTIONS.md).* We have written documentation to help you build an OpenPEMF device yourself. Expect an initial cost of roughly $100 (USD) to construct an OpenPEMF unit.
-
 ## Free & Open-Source
 
 OpenPEMF is 100% free with no drawbacks or limitations. There is no "premium" version; you get the latest and greatest, all licensed under the GPL-3.0.
