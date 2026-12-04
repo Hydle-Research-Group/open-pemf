@@ -51,7 +51,7 @@ The firmware also allows the session frequency to be changed. Users can pick bet
 
 As a first statement: The OpenPEMF unit and other PEMF devices do **NOT** generate ionizing radiation. OpenPEMF operates at a frequency well below that of radio waves, and is technically considered low to ultra-low frequency.
 
-As a second statement: The OpenPEMF firmware is written with many important design choices. You can read [our official guide](https://github.com/Hydle-Research-Group/media/blob/main/standards/medical.md) for writing medical-grade software, or look at the architecture below: 
+As a second statement: The OpenPEMF firmware is written with many important design choices. You can read [our official guide](https://github.com/Hydle-Research-Group/media/blob/main/standards/software.md) for writing safety-critical software, or look at the architecture below: 
 
 ![OpenPEMF Firmware Architecture](assets/schematics/firmware.png)
 
