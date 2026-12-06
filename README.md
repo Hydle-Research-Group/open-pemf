@@ -15,7 +15,7 @@ Whilst the effects of [PEMF therapy](https://my.clevelandclinic.org/health/treat
 
 At its core, OpenPEMF uses a coil of wire and a pulse generator. This setup creates a changing electromagnetic field, simply by running current through the coil via the pulse generator. The device runs on 12V DC with a peak current of ~2A.
 
-The pulse generator we chose is a repurposed [TMC2209 stepper motor driver](https://global.bttwiki.com/TMC2209.html). The TMC2209 outputs two sinusoidal-like waves (two phases), with one phase offset by 60° depending on the configuration. The actual "treatment applicator" is a handheld plastic assembly. Inside are the two phases of wire, wound in a coil with a diameter of 10cm.
+The pulse generator we chose is a repurposed [TMC2209 stepper motor driver](https://global.bttwiki.com/TMC2209.html). The TMC2209 outputs two sinusoidal-like waves (two phases), with one phase offset by 90° depending on the configuration. The actual "treatment applicator" is a handheld plastic assembly. Inside are the two phases of wire, wound in a coil with a diameter of 10cm.
 
 The BEMER Group [describes using a special waveform](https://patents.google.com/patent/US8808159B2/en) for stimulating "autoregulatory mechanisms in the organism". This requires modifying the strength of the magnetic field, which is dependent on current and the number of turns per unit length:
 
@@ -45,11 +45,11 @@ The OpenPEMF firmware is designed to have 3 levels a user can "session" with. Al
 - Level 2 lasts 15 minutes and reaches medium intensity.
 - Level 3 lasts 20 minutes and reaches the highest intensity.
 
-The firmware also allows the session frequency to be changed. Users can pick between 1 up to 1000Hz (1kHz). By default, the frequency of a session is set to 60Hz.
+The firmware also allows the session frequency to be changed. Users can pick between 10 up to 1000Hz (1kHz). By default, the frequency of a session is set to 60Hz.
 
 ## Safety First
 
-As a first statement: The OpenPEMF unit and other PEMF devices do **NOT** generate ionizing radiation. OpenPEMF operates at a frequency well below that of radio waves, and is technically considered low to ultra-low frequency.
+As a first statement: The OpenPEMF unit and other PEMF devices do **NOT** generate ionizing radiation. OpenPEMF operates at a frequency in the radio wave spectrum, and is technically considered low to ultra-low frequency.
 
 As a second statement: The OpenPEMF firmware is written with many important design choices. You can read [our official guide](https://github.com/Hydle-Research-Group/media/blob/main/standards/software.md) for writing safety-critical software, or look at the architecture below: 
 
